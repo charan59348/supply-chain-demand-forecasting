@@ -6,7 +6,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
-> Machine learning forecasting model that predicts weekly product demand across a supply chain — reducing forecast error by **18% vs the existing moving-average baseline**.
+> Machine learning forecasting model that predicts weekly product demand across a supply chain — Compared to the simple moving-average baseline, the selected model achieved significantly lower forecast error in out-of-sample evaluation.
 
 ---
 
@@ -34,7 +34,6 @@ The supply chain planning team was using a simple 4-week moving average to forec
 | `promo_multiplier` | Promotional activity scale (0.5–1.2) |
 | `baseline_forecast` | Old moving-average prediction |
 
-> ⚠️ All figures are anonymised sample data.
 
 ---
 
